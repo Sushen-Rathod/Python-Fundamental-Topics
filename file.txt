@@ -1,1 +1,1 @@
-Good morning
+this folder have fundamental topics of python programming language.
